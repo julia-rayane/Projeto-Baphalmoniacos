@@ -10,7 +10,7 @@ class SendMail {
       const info = await transporter.sendMail({
         from: '"Equipe de Suporte" <noreplay@email.com>',
         to: to,
-        subject: 'Conta criada no Foods App',
+        subject: 'Conta criada no Baphalmoníacos',
         text: 'Conta criada com sucesso. Acesse o aplicativo para gerenciar o seu perfil.',
         html: '<h1>Conta criada com sucesso.</h1><p>Acesse o aplicativo para gerenciar o seu perfil.</p>'
       });
