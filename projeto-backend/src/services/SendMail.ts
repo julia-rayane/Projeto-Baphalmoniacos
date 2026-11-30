@@ -8,11 +8,11 @@ class SendMail {
       const transporter = nodemailer.createTransport(config);
 
       const info = await transporter.sendMail({
-        from: '"Equipe de Suporte" <noreplay@email.com>',
+        from: '"Equipe Baphalmoniácos" <noreply@baphalmoniacos.com>',
         to: to,
-        subject: 'Conta criada no Foods App',
-        text: 'Conta criada com sucesso. Acesse o aplicativo para gerenciar o seu perfil.',
-        html: '<h1>Conta criada com sucesso.</h1><p>Acesse o aplicativo para gerenciar o seu perfil.</p>'
+         subject: 'Conta criada no Baphalmoniácos',
+        text: 'Conta criada com sucesso. Acesse o site para gerenciar o seu perfil.',
+        html: '<h1>Conta criada com sucesso.</h1><p>Acesse o site para gerenciar o seu perfil.</p>'
       });
 
       console.log('Send email:', nodemailer.getTestMessageUrl(info));
