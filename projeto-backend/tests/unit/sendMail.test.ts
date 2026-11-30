@@ -40,7 +40,7 @@ describe('SendMail.createNewUser', () => {
 
     const mensagem = enviar.mock.calls[0].arguments[0] as Record<string, string>;
     assert.equal(mensagem.to, 'nova.pessoa@exemplo.com');
-    assert.equal(mensagem.subject, 'Conta criada no Foods App');
+    assert.equal(mensagem.subject, 'Conta criada no Baphalmoniácos');
     assert.match(mensagem.text, /Conta criada com sucesso/);
   });
 
