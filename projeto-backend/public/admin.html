@@ -49,6 +49,9 @@
                 <label for="descricaoProduto">Descrição:</label>
                 <textarea id="descricaoProduto" rows="3" placeholder="Ingredientes ou detalhes do prato..."></textarea>
                 
+                <label for="fotoProduto">Foto (nome do arquivo):</label>
+                <input type="text" id="fotoProduto" placeholder="Ex: choco-pie.jpeg">
+                
                 <label for="selectCategoria">Categoria:</label>
                 <select id="selectCategoria" required>
                     <option value="">Carregando categorias...</option>
@@ -138,6 +141,7 @@
             const nome = document.getElementById('nomeProduto').value;
             const preco = parseFloat(document.getElementById('precoProduto').value);
             const descricao = document.getElementById('descricaoProduto').value;
+            const foto = document.getElementById('fotoProduto').value.trim();
             const id_categoria_fk = parseInt(document.getElementById('selectCategoria').value);
 
             const res = await fetch('/produtos', {
@@ -146,7 +150,7 @@
                     'Content-Type': 'application/json',
                     'Authorization': `Bearer ${token}`
                 },
-                body: JSON.stringify({ nome, preco, descricao, id_categoria_fk })
+                body: JSON.stringify({ nome, preco, descricao, foto, id_categoria_fk })
             });
 
             if (res.ok) {
